@@ -1,82 +1,100 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Developer Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1120">
+  <meta name="description" content="A personal portfolio showcasing development projects, skills and learning.">
+  <title>Your Name — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Go to home"><span class="brand-mark">Y</span><span>YourName<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeBtn" type="button" aria-label="Switch to light theme"><span class="theme-icon">☼</span><span class="theme-label">Light mode</span></button>
+  </header>
 
-    <header>
-        <h2>DevPortfolio</h2>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-        </nav>
-
-        <button id="themeBtn">Light Mode</button>
-    </header>
-
-    <section id="home" class="hero">
-        <p class="tag">HELLO, WORLD!</p>
-        <h1>I'm a Developer.</h1>
-        <p>I build things for the web and love learning new technologies.</p>
-        <a href="#projects" class="btn">Explore Projects</a>
-    </section>
-
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I'm a student interested in programming, technology,
-            artificial intelligence and web development.
-        </p>
-    </section>
-
-    <section id="skills">
-        <h2>My Skills</h2>
-        <div class="skills-container">
-            <span>Python</span>
-            <span>C++</span>
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Git & GitHub</span>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE TO LEARN & BUILD</p>
+        <h1>Building things<br>for the <span class="gradient-text">digital world.</span></h1>
+        <p class="hero-description">I'm a developer in progress, interested in software, the web and artificial intelligence. I enjoy turning ideas into useful things and learning how they work.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about">A little about me <span aria-hidden="true">↓</span></a>
         </div>
-    </section>
-
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <div class="project-container">
-            <div class="project-card">
-                <h3>Portfolio Website</h3>
-                <p>A personal website built using HTML and CSS.</p>
-                <button class="detailsBtn">View Details</button>
-            </div>
-
-            <div class="project-card">
-                <h3>Python Application</h3>
-                <p>A beginner-friendly application built with Python.</p>
-                <button class="detailsBtn">View Details</button>
-            </div>
-
-            <div class="project-card">
-                <h3>AI Application</h3>
-                <p>An upcoming project exploring artificial intelligence.</p>
-                <button class="detailsBtn">View Details</button>
-            </div>
+        <div class="hero-meta"><span>Based in India</span><span class="meta-divider"></span><span>Curious by default</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative abstract code illustration">
+        <div class="visual-glow"></div>
+        <div class="visual-card">
+          <div class="visual-top"><span></span><span></span><span></span><p>developer.js</p></div>
+          <div class="code-lines">
+            <p><span class="line-no">01</span><span class="code-purple">const</span> <span class="code-blue">developer</span> = {</p>
+            <p><span class="line-no">02</span>&nbsp;&nbsp;curiosity: <span class="code-green">"always"</span>,</p>
+            <p><span class="line-no">03</span>&nbsp;&nbsp;learning: <span class="code-green">true</span>,</p>
+            <p><span class="line-no">04</span>&nbsp;&nbsp;build: <span class="code-yellow">()</span> =&gt; <span class="code-green">"ideas"</span></p>
+            <p><span class="line-no">05</span>};</p>
+            <p class="code-comment"><span class="line-no">06</span>// turning ideas into reality</p>
+          </div>
+          <div class="visual-footer"><span class="status-dot"></span> Always improving</div>
         </div>
+        <div class="floating-chip chip-one">⌘ &nbsp; Create</div>
+        <div class="floating-chip chip-two">✳ &nbsp; Explore</div>
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 My Portfolio. Built with curiosity.</p>
-    </footer>
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A bit about me<span class="accent">.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I like understanding how technology works — then using that knowledge to build something of my own.</p>
+        <div class="about-copy"><p>My interests sit around programming, web development and AI. I'm focused on strengthening the fundamentals, experimenting with projects and getting better with every iteration.</p><p>This portfolio is a growing record of what I'm learning and what I build along the way.</p></div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="section-wrap section-block" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Tools I work with<span class="accent">.</span></h2><p class="section-intro">A growing toolkit — focused on fundamentals, not just collecting logos.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-index">01</span><div><h3>Programming</h3><p>Python · C++</p></div><span class="skill-symbol">⌘</span></article>
+        <article class="skill-card"><span class="skill-index">02</span><div><h3>Web</h3><p>HTML · CSS · JavaScript</p></div><span class="skill-symbol">⌁</span></article>
+        <article class="skill-card"><span class="skill-index">03</span><div><h3>Tools</h3><p>Git · GitHub · VS Code</p></div><span class="skill-symbol">⌘</span></article>
+        <article class="skill-card"><span class="skill-index">04</span><div><h3>Exploring</h3><p>NumPy · Machine Learning</p></div><span class="skill-symbol">✳</span></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-heading projects-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I'm building<span class="accent">.</span></h2></div><span class="work-count">01 — 03</span></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-art art-web"><div class="browser-bar"><i></i><i></i><i></i><span>your-portfolio.dev</span></div><div class="mini-layout"><div class="mini-sidebar"></div><div class="mini-content"><b></b><b></b><span></span><span></span><span></span></div></div></div>
+          <div class="project-info"><div class="project-topline"><span class="project-type">WEB DEVELOPMENT</span><span class="project-number">01</span></div><h3>Personal Portfolio</h3><p>A responsive home for my work, interests and experiments, built with the fundamentals of the web.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-python"><span class="python-symbol">Py</span><div class="python-lines"><i></i><i></i><i></i><i></i></div></div>
+          <div class="project-info"><div class="project-topline"><span class="project-type">PROGRAMMING</span><span class="project-number">02</span></div><h3>Python Projects</h3><p>Small applications and experiments created while improving my Python skills.</p><div class="project-tags"><span>Python</span><span>Problem solving</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-ai"><div class="ai-orbit orbit-a"></div><div class="ai-orbit orbit-b"></div><span class="ai-core">✳</span></div>
+          <div class="project-info"><div class="project-topline"><span class="project-type">EXPLORATION</span><span class="project-number">03</span></div><h3>AI / ML Experiments</h3><p>Learning the ideas behind machine learning through small, hands-on experiments.</p><div class="project-tags"><span>NumPy</span><span>Machine learning</span></div></div>
+        </article>
+      </div>
+      <p class="projects-note">More projects will appear here as they're ready to share.</p>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><p class="eyebrow">04 / GET IN TOUCH</p><h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2><p>I'm always interested in learning, collaborating and discussing interesting ideas.</p><a class="button button-primary" href="mailto:your-email@example.com">Say hello <span aria-hidden="true">↗</span></a><p class="email-note">Replace this placeholder with your email address.</p></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">Y</span><span>YourName<span class="brand-dot">.</span></span></a><p>Designed & built with care. <span>© <span id="year"></span></span></p><a class="back-top" href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
