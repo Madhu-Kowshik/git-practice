@@ -1,28 +1,27 @@
-
-console.log("Portfolio website loaded!");
-
-// Dark and light mode
-
 const themeBtn = document.getElementById("themeBtn");
+const year = document.getElementById("year");
 
-themeBtn.addEventListener("click", function () {
-    document.body.classList.toggle("light-mode");
+// Keep the footer year current.
+year.textContent = new Date().getFullYear();
 
-    if (document.body.classList.contains("light-mode")) {
-        themeBtn.textContent = "Dark Mode";
-    } else {
-        themeBtn.textContent = "Light Mode";
-    }
-});
+// Restore the visitor's theme preference.
+const savedTheme = localStorage.getItem("portfolio-theme");
+if (savedTheme === "light") {
+  document.body.classList.add("light-mode");
+}
 
-// Project details
+function updateThemeButton() {
+  const isLight = document.body.classList.contains("light-mode");
+  themeBtn.querySelector(".theme-icon").textContent = isLight ? "☾" : "☼";
+  themeBtn.querySelector(".theme-label").textContent = isLight ? "Dark mode" : "Light mode";
+  themeBtn.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+}
 
-const detailButtons = document.querySelectorAll(".detailsBtn");
+updateThemeButton();
 
-detailButtons.forEach(function (button) {
-    button.addEventListener("click", function () {
-        const projectName = button.parentElement.querySelector("h3").textContent;
-
-        alert("You selected: " + projectName);
-    });
+themeBtn.addEventListener("click", () => {
+  document.body.classList.toggle("light-mode");
+  const selectedTheme = document.body.classList.contains("light-mode") ? "light" : "dark";
+  localStorage.setItem("portfolio-theme", selectedTheme);
+  updateThemeButton();
 });
