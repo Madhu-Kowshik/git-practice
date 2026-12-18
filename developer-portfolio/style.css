@@ -10,6 +10,7 @@ body {
     background: #0f172a;
     color: white;
     line-height: 1.6;
+    transition: 0.3s;
 }
 
 header {
@@ -18,16 +19,30 @@ header {
     align-items: center;
     padding: 25px 10%;
     background: #111c33;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 25px;
+    margin-left: 20px;
 }
 
 nav a:hover {
     color: #38bdf8;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+}
+
+#themeBtn {
+    background: #38bdf8;
+    color: #0f172a;
 }
 
 .hero {
@@ -69,6 +84,19 @@ section h2 {
     color: #38bdf8;
 }
 
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skills-container span {
+    background: #1e293b;
+    padding: 15px 25px;
+    border-radius: 8px;
+}
+
 .project-container {
     display: flex;
     gap: 20px;
@@ -82,11 +110,22 @@ section h2 {
     border-radius: 10px;
     flex: 1;
     min-width: 200px;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
 }
 
 .project-card p {
     color: #cbd5e1;
-    margin-top: 10px;
+    margin: 10px 0;
+}
+
+.detailsBtn {
+    margin-top: 12px;
+    background: #0284c7;
+    color: white;
 }
 
 footer {
@@ -96,13 +135,38 @@ footer {
     color: #94a3b8;
 }
 
+/* Light theme */
+
+body.light-mode {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+body.light-mode header,
+body.light-mode footer {
+    background: #dbeafe;
+}
+
+body.light-mode .project-card,
+body.light-mode .skills-container span {
+    background: #e2e8f0;
+}
+
+body.light-mode .hero p,
+body.light-mode .project-card p {
+    color: #475569;
+}
+
 @media (max-width: 600px) {
     header {
         flex-direction: column;
-        gap: 15px;
     }
 
     .hero h1 {
         font-size: 38px;
+    }
+
+    nav a {
+        margin: 5px;
     }
 }
